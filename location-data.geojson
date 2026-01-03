@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bàn Thờ Sơn Vũ - Canh Nậu",
+        "category": "Nội thất phòng thờ",
+        "website": "https://vach-ngan.com",
+        "address": "Làng nghề Canh Nậu, Thạch Thất, Hà Nội",
+        "description": "Chuyên bàn thờ gỗ gụ và vách ngăn CNC cao cấp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [105.5894, 21.0125]
+      }
+    }
+  ]
+}
